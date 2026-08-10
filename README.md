@@ -4,9 +4,9 @@
 
 # ⚔️ KeroLolTools
 
-### League of Legends · Auto Ban · Pick · Accept
+### League of Legends · Auto Ban · Pick · Accept · Rune · Spell
 
-`ban` · `pick` · `lock` · `accept` — hepsi tek panelde
+`ban` · `pick` · `lock` · `accept` · `rune` · `spell` — hepsi tek panelde
 
 <br/>
 
@@ -33,6 +33,7 @@
 
 > Sıra sende → doğru **ban**  
 > Lane’in belli → doğru **pick + lock**  
+> Pick sonrası → **rune + spell**  
 > Maç çıktı → **auto-accept**
 
 Daha az tıklama. Daha az stres. Daha temiz draft.
@@ -47,7 +48,7 @@ Daha az tıklama. Daha az stres. Daha temiz draft.
 
 ### 🎯 Lane’e göre Pick
 Top / Jungle / Mid / ADC / Support  
-her koridor için ayrı şampiyon.
+şampiyon logolarıyla seçim.
 
 </td>
 <td width="50%">
@@ -83,22 +84,25 @@ Yanlış lane → uyarır, işlem yapmaz.
 </td>
 <td>
 
-### 🖱️ UI Fallback
-LCU yazmazsa arayüz üzerinden dener.
+### ✨ Önerilen / Kendi Rune
+Riot önerileri (alt rün logoları)  
+veya kendi sayfanı logolarla kur.
 
 </td>
 </tr>
 <tr>
 <td>
 
-### 🛑 Stop After Pick
-Pick kilitlenince bot durur.
+### 🪄 Auto Spells
+Lane’e göre D / F spell.  
+İkonlarla seç, pick sonrası uygula.
 
 </td>
 <td>
 
-### 🔔 Log + Bildirim
-Temiz Türkçe log, toast, Windows bildirimi.
+### 💾 Preset + Ses
+Loadout kaydet / yükle.  
+Ban · pick · rune · spell bip’leri.
 
 </td>
 </tr>
@@ -106,19 +110,63 @@ Temiz Türkçe log, toast, Windows bildirimi.
 
 ---
 
-## 🖥️ Arayüz
+## 🖥️ Ekran görüntüleri
+
+### Pick · şampiyon logoları
 
 <div align="center">
 
-### Modern · Altın / Lacivert · Animasyonlu
+<img src="screens/01-pick-champ-icons.png" alt="Pick + şampiyon ikonları" width="720"/>
 
-| 🏷️ Logo | ✨ Ambient glow | 📜 Scrollable champ list |
-|:---:|:---:|:---:|
-| KK crest | panel shimmer | hızlı arama |
+</div>
 
-| 🧩 PICK / BAN | 🧭 Role chips | 🚦 BAŞLAT / DURDUR |
-|:---:|:---:|:---:|
-| tek tık mod | lane seçimi | anında kontrol |
+### RUNE · Önerilen
+
+<div align="center">
+
+<img src="screens/02-rune-onerilen.png" alt="Önerilen rünler" width="520"/>
+
+</div>
+
+Keystone + alt rün + shard fotoğrafları tek satırda.
+
+### RUNE · Kendi builder
+
+<div align="center">
+
+<img src="screens/03-rune-kendi-ana.png" alt="Kendi rün · ana ağaç" width="520"/>
+
+<br/><br/>
+
+<img src="screens/04-rune-kendi-yan.png" alt="Kendi rün · yan ağaç" width="520"/>
+
+<br/><br/>
+
+<img src="screens/05-rune-shards.png" alt="Shard seçimi" width="420"/>
+
+</div>
+
+Stil logoları → keystone → satırlar → yan ağaç → shard → **Bu sayfayı kaydet**.
+
+### SPELL
+
+<div align="center">
+
+<img src="screens/06-spell.png" alt="Summoner spell seçimi" width="520"/>
+
+</div>
+
+### Ayarlar · Preset · Log
+
+<div align="center">
+
+<img src="screens/07-ayarlar.png" alt="Ayarlar" width="280"/>
+&nbsp;
+<img src="screens/08-preset-baslat.png" alt="Preset ve BAŞLAT" width="280"/>
+
+<br/><br/>
+
+<img src="screens/09-log.png" alt="Log paneli" width="360"/>
 
 </div>
 
@@ -129,9 +177,11 @@ Temiz Türkçe log, toast, Windows bildirimi.
 ```text
 1) PICK  → her lane’e şampiyon seç
 2) BAN   → her lane’e ban seç
-3) Lane wait’te beklediğin roller
-4) BAŞLAT
-5) LoL client’ta queue / champ select
+3) RUNE  → Önerilen veya Kendi sayfa
+4) SPELL → D / F seç
+5) Lane wait’te beklediğin roller
+6) BAŞLAT
+7) LoL client’ta queue / champ select
 ```
 
 <details>
@@ -139,6 +189,7 @@ Temiz Türkçe log, toast, Windows bildirimi.
 
 - **Draft mode** açık kalsın (rank/draft için)  
 - **Lane wait** ile yanlış role ban/pick gitmez  
+- **Kendi rün** için tüm satırları doldur → *Bu sayfayı kaydet*  
 - Kaydet’e basmayı unutma  
 - Log’da `seçildi / seçilmedi` satırlarını takip et  
 
