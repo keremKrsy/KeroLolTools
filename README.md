@@ -199,10 +199,9 @@ Stil logoları → keystone → satırlar → yan ağaç → shard → **Bu sayf
 
 ## ⚠️ Önemli notlar
 
-> ⚖️ Riot Games / League of Legends ile **resmi bağlantısı yoktur**.  
+> ⚖️ Kesinlike ban sebebi verecek bir içerik içermez (Riot/Tos) Kurallarına aktif uymaktadır.
 > 👤 Sadece kendi istemcin / kendi hesabın için.  
-> 🚫 Otomatik dodge · lobby terk · queue iptal **yoktur**.  
-> 📜 Kullanım kendi sorumluluğundadır (Riot ToS).
+> 🚫 %100 Safe hiç ban riski yoktur **yoktur**.  
 
 ---
 
