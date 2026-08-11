@@ -102,7 +102,7 @@ Lane’e göre D / F spell.
 
 ### 💾 Preset + Ses
 Loadout kaydet / yükle.  
-Ban · pick · rune · spell bip’leri.
+Ban · pick · rune · spell bip’leri seni uyarır iyi bir özelliktir .
 
 </td>
 </tr>
